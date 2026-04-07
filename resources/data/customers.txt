@@ -1,0 +1,6 @@
+1::Abdel-Rahman Tawil::07555555555::::false::false::Adult::None::
+2::Kostas Vlachos::07596454545::::false::false::Adult::None::
+3::Ram Sharma::9841237778::ram.sharma@gmail.com::false::false::Adult::None::
+4::Sita Thapa::9851567899::sita.thapa@gmail.com::false::false::Senior::Vegetarian::
+5::Arjun Kafle::9823456789::arjun.kafle@gmail.com::false::false::Adult::Vegan::
+6::Aayush Shrestha::9812345678::aayush.shrestha@gmail.com::false::false::Child::Non-Vegetarian::

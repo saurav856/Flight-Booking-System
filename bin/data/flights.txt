@@ -1,0 +1,9 @@
+1::LH2560::Birmingham::Munich::2022-11-25::100::100.0::true::Economy::false::
+2::BHA101::Kathmandu::Pokhara::2026-02-15::50::100.0::false::Economy::false::
+3::BHA305::Kathmandu::Biratnagar::2026-02-28::25::100.0::false::Business::false::
+4::BHA204::Kathmandu::Nepaljung::2026-02-18::60::100.0::false::First Class::false::
+5::BHA201::Kathmandu::Janakpur::2026-03-05::40::100.0::false::Economy::false::
+6::BHA202::Lukla::Kathmandu::2026-02-20::1::100.0::false::Economy::false::
+7::Aa105::Kathmandu::Tulsipur::2026-02-08::100::100.0::false::Economy::false::
+8::Lah106::Janakpur::Kathmandu::2026-01-01::100::100.0::false::Economy::false::
+9::ba106::ktm::india::2026-01-02::100::100.0::false::Economy::false::
